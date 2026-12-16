@@ -1,0 +1,16 @@
+{
+  "name": "Toilet Try Adventure",
+  "short_name": "Potty Quest",
+  "description": "A 30-day toilet try adventure calendar with stickers, streaks and a grand prize.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1640",
+  "theme_color": "#0B1640",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

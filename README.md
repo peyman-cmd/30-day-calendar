@@ -16,6 +16,8 @@ A playful 30-day potty-training calendar (Dec 14, 2026 – Jan 12, 2027) that ru
 
 1. In the repository, open **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
-3. Open `https://<your-username>.github.io/30-day-calendar/` on the phone and use **Add to Home Screen**.
+3. Open `https://<your-username>.github.io/30-day-calendar/` on the phone and use **Add to Home Screen** (Safari: Share → Add to Home Screen; Chrome: ⋮ → Add to Home screen / Install app).
 
-Progress is stored on each device separately. Everything except the Google Fonts is built into the file, so it keeps working offline once loaded (with system fonts when offline).
+The home-screen icon comes from `apple-touch-icon.png` (iPhone/iPad) and `manifest.webmanifest` with `icon-192.png` / `icon-512.png` (Android). Keep these files next to `index.html`.
+
+Progress is stored on each device separately. Apart from the icon files and Google Fonts, everything is built into `index.html`, so it keeps working offline once loaded (with system fonts when offline).
