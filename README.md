@@ -8,7 +8,7 @@ A playful 30-day potty-training calendar (Dec 14, 2026 – Jan 12, 2027) that ru
 - **Each day:** tap to stamp a ✓ for trying, toggle a 💩 for days he pooped, and count toilet sits with − / +.
 - **Celebrations:** stamp and pop animations, cheer pop-ups, confetti and synthesized sounds (Sound On/Off toggle, plus a Cheer! test button).
 - **Progress:** Days Marked, In a Row, Best Streak, total 💩 and total 🚽 sits, with a progress bar.
-- **Sticker book:** a collectible hero card unlocks at 5, 10, 15, 20 and 25 days in a row. Tap a card to open it full size.
+- **Sticker book:** 10 Dragon Friends cards, one unlocked for every 3 days in a row (3, 6, 9 … 30). Locked cards show as a blurred mystery; tap any card to open it full size. Card images live in `cards/`.
 - **Grand Prize:** one prize, typed into the page, revealed when all 30 days are marked.
 - **Saves automatically** in the browser (`localStorage`): the name (edit it in the header), prize, sound setting and all progress. Reset asks for confirmation first.
 
